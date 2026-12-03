@@ -1,0 +1,18 @@
+# REGIONS: number of regions, then number of rings in each region
+REGIONS 1
+2
+4
+-8 -8
+8 -8
+8 8
+-8 8
+4
+-2 -2
+2 -2
+2 2
+-2 2
+CLIP_POLYGON 4
+-10 -10
+10 -10
+10 10
+-10 10

@@ -1,0 +1,27 @@
+# Number of polygons, then vertex count and vertices in order
+POLYGONS 4
+4
+-22 -13
+4 -13
+4 5
+-22 5
+3
+-5 -12
+22 0
+-5 15
+4
+-4 -3
+4 -3
+4 3
+-4 3
+3
+17 13
+24 13
+20 19
+# Optional default clipping polygon; editable after loading
+CLIP_POLYGON 5
+-10 -8
+10 -8
+12 4
+0 10
+-12 4

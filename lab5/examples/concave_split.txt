@@ -1,0 +1,16 @@
+# U-shaped polygon; intersection with horizontal strip gives two components
+POLYGONS 1
+8
+-6 -6
+6 -6
+6 6
+2 6
+2 -2
+-2 -2
+-2 6
+-6 6
+CLIP_POLYGON 4
+-8 0
+8 0
+8 5
+-8 5
