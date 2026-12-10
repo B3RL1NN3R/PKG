@@ -5,7 +5,7 @@ Qt desktop application for 3D visualization of the Cyrillic letter Р and proced
 ## Download
 Windows version:
 
-[Download TransformLab](https://github.com/B3RL1NN3R/PKG/releases/tag/TransformLab)
+[Download TransformLab v1.0.0](https://github.com/B3RL1NN3R/PKG/releases/tag/TransformLab)
 
 ## Features
 
